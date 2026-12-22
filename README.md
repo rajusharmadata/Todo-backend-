@@ -35,3 +35,9 @@ node index.js
 - LinkedIn: [linkedin.com/in/rajukumarlinkd](https://www.linkedin.com/in/rajukumarlinkd)
 - Portfolio: [devraju.netlify.app](https://devraju.netlify.app)
 - GitHub: [@rajusharmadata](https://github.com/rajusharmadata)
+
+## Configuration & health
+
+Copy `.env.example` to `.env` and set `DATABASE_URL` (MongoDB connection
+string) and optionally `PORT`. Run with `npm start`.
+Health check: `GET /health`. Todo API is mounted under `/api/v1`.
